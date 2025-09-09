@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>E-Shop | Checkout</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header class="nav">
+    <div class="logo">E-Shop</div>
+  </header>
+
+  <main class="container">
+    <h2 class="section-title">Checkout</h2>
+    <form id="checkoutForm" class="checkout-form">
+      <input type="text" id="shipName" placeholder="Full name" required />
+      <input type="text" id="shipAddress" placeholder="Address" required />
+      <input type="text" id="shipCity" placeholder="City" required />
+      <input type="text" id="shipPin" placeholder="PIN / ZIP" required />
+      <input type="tel" id="shipPhone" placeholder="Phone number" required />
+      <div class="radio-row">
+        <label><input type="radio" name="pay" value="cod" checked/> Cash on Delivery</label>
+        <label><input type="radio" name="pay" value="card" /> Pay by Card</label>
+      </div>
+      <button type="submit" class="primary">Place Order</button>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

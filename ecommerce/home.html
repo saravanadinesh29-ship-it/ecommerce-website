@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>E-Shop | Home</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header class="nav">
+    <div class="logo">E-Shop</div>
+    <nav class="nav-right">
+      <span id="welcomeUser"></span>
+      <a href="cart.html" class="cart-link">Cart (<span id="cartCount">0</span>)</a>
+      <button id="logoutBtn" class="ghost">Logout</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <h1>Find what you love</h1>
+        <p>Shop across categories — Shoes, Electronics, Fashion, Groceries & more.</p>
+      </div>
+      <img src="https://images.unsplash.com/photo-1556740738-b6a63e27c4df?auto=format&fit=crop&w=900&q=60" alt="shopping hero">
+    </section>
+
+    <h2 class="section-title">Shop by Category</h2>
+    <section id="categories" class="categories-grid"></section>
+
+    <h2 class="section-title">Featured Products</h2>
+    <section id="featured" class="product-grid"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
